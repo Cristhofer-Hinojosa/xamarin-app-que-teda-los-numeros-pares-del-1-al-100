@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="numerospares.MainPage">
+
+    <StackLayout>
+        <Frame BackgroundColor="#fbc531" 
+           Padding="25" 
+           CornerRadius="0">
+
+            <Label Text="⚖️ 2. Números pares del 1 al 100 (while)" 
+               HorizontalTextAlignment="Center" 
+               TextColor="White" 
+               FontSize="25"/>
+        </Frame>
+
+        <ListView x:Name="ParesList">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame Padding="1" 
+                           Margin="5" 
+                           BackgroundColor="#dff9fb" 
+                           CornerRadius="10">
+                            <Label Text="{Binding .}" 
+                               FontSize="18" 
+                               TextColor="DarkGreen" />
+                            <!-- Cambia color aquí -->
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </StackLayout>
+
+</ContentPage>
